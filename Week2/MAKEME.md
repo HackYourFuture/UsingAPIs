@@ -1,11 +1,11 @@
-# Homework Using API's Week 2
+# Assignments Using API's Week 2
 
 ## **Todo list**
 
 1. Practice the concepts
 2. Prep exercises
 3. Code along
-4. Homework exercises
+4. Assignments exercises
 5. Interview preparation
 6. Extra: Code along
 
@@ -25,19 +25,22 @@ Inside your `Using API's` fork, go to the folder `Week2`. Inside of that folder,
 
 ## **3. Code along**
 
-In the following "code along" you'll be building a complete Weather App that makes use of the [Darksky API](https://darksky.net).
+In the following "code along" you'll be building a complete Weather App that makes use of the [Darksky API](https://darksky.net). Darksky has stopped supporting signups, so you can use an alternative [openweathermap API](https://openweathermap.org). For the icons you can use the url `http://openweathermap.org/img/wn/${icon}@2x.png` where ${icon} is where you need to put the data.
 
 - [Build a Weather App with Vanilla JavaScript Tutorial](https://www.youtube.com/watch?v=wPElVpR1rwA)
 
-## **4. Homework exercises**
+## **4. Assignments exercises**
 
-This week we expect you to do the exercises in the corresponding module/week folder (Using API's / Week 2). Have a look at the [homework guide](https://github.com/HackYourFuture/UsingAPIs/blob/main/homework-handin-guide.md) to see how to hand in your homework.
+This week we expect you to do the exercises in the corresponding module/week folder (Using API's / Week 2). Have a look at the [assignments guide](https://github.com/HackYourFuture/UsingAPIs/blob/main/hand-in-assignments-guide.md) to see how to hand in your assignments.
 
-*NOTE: do NOT forget to checkout the main branch before creating the branch for this week. Otherwise your previous homework will be a part of the PR*
+*NOTE: do NOT forget to checkout the main branch before creating the branch for this week. Otherwise your previous assignments will be a part of the PR*
 
-## **5. Interview preparation**
+## **5. Career Training 1 (If not completed yet)**
 
-After reading the info on the [‘Interview Preparation’ Repo](https://github.com/HackYourFuture/interviewpreparation), make a copy of [this file](https://docs.google.com/document/u/2/d/114rTGS4eG6tpkrMAyVIdvgTrnpmkRL6ax_smkw1B0HI/copy) and submit your answers to the team [here](https://hackyourfuture.typeform.com/to/s6zYAugm). These answers will help us assess how ready you are for interviews and we will also discuss your answers in the Career Training Session II which will happen this (or next) week. More information about this session will be shared on Slack!
+Remember that the Career Training 1 session is coming up (check your class channel on slack for the exact date). Before the session make sure you have:
+
+- Read the whole [personal brand repository](https://github.com/HackYourFuture/yourpersonalbrand).
+- Done the [assignments](https://github.com/HackYourFuture/yourpersonalbrand/blob/main/yourcurriculum.md#4-submitting-your-cv-to-the-hyf-team) for the repository.
 
 ## **6. Extra: Code along**
 
@@ -51,4 +54,4 @@ He uses some things that will be new for you:
 
 ## Done early?
 
-Have a look at the project for next week and start thinking of ideas. You can even start a bit already if you wish, just remember to make sure all your homework is done beforehand!
+Have a look at the project for next week and start thinking of ideas. You can even start a bit already if you wish, just remember to make sure all your assignments is done beforehand!
